@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meus Jogos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="intro" class="tela ativa">
+    <h1>🎮 Meus Jogos</h1>
+    <button onclick="irPara('menu')">Começar</button>
+  </section>
+
+  <section id="menu" class="tela">
+    <h2>Menu</h2>
+    <button onclick="abrirJogos()">Jogar</button>
+    <button onclick="irPara('opcoes')">Opções</button>
+    <button onclick="sair()">Sair</button>
+  </section>
+
+  <section id="selecao" class="tela">
+    <h2>Escolha um jogo</h2>
+    <div id="lista-jogos"></div>
+    <button onclick="irPara('menu')">Voltar</button>
+  </section>
+
+  <section id="opcoes" class="tela">
+    <h2>Opções</h2>
+    <label><input type="checkbox" id="tema"> Tema escuro</label>
+    <button onclick="irPara('menu')">Voltar</button>
+  </section>
+
+  <section id="jogo" class="tela">
+    <div id="area-jogo"></div>
+    <button onclick="abrirJogos()">Voltar</button>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

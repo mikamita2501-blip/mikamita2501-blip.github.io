@@ -1,0 +1,4 @@
+[
+  { "nome": "Jogo da Velha", "icone": "❌", "arquivo": "games/jogo-da-velha.js" },
+  { "nome": "Memória", "icone": "🧠", "arquivo": "games/memoria.js" }
+]
